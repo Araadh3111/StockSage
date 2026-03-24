@@ -1,0 +1,2 @@
+# StockSage
+Ai Stock Analyser : )
